@@ -5087,7 +5087,23 @@
     "category": "SEO Tools",
     "pricing": "Freemium",
     "description": "Run a free website report covering page speed, AI crawler access, trust and security checks, with two scans monthly, no signup.",
-    "featured": false
+    "featured": false,
+    {
+      "name": "Top10Gap",
+      "url": "https://top10gap.com/tools",
+      "category": "SEO Tools",
+      "pricing": "Free",
+      "description": "Free YouTube buyer-keyword SERP audits and a Title Freshness Grader that score commercial search results by how beatable the top videos are.",
+      "featured": false
+  }
+
+
+
+
+
+
+
+
   },
   {
     "category": "Audio Tools",
